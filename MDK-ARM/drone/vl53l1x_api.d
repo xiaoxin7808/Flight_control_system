@@ -1,0 +1,9 @@
+drone\vl53l1x_api.o: ..\Interface\Src\VL53L1X_api.c
+drone\vl53l1x_api.o: ../InterFace/Inc/VL53L1X_api.h
+drone\vl53l1x_api.o: ../InterFace/Inc/vl53l1_platform.h
+drone\vl53l1x_api.o: ../InterFace/Inc/vl53l1_types.h
+drone\vl53l1x_api.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stdint.h
+drone\vl53l1x_api.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stddef.h
+drone\vl53l1x_api.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\string.h
+drone\vl53l1x_api.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stdio.h
+drone\vl53l1x_api.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stdlib.h

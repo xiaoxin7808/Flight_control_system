@@ -1,0 +1,10 @@
+drone\vl53l1x_calibration.o: ..\Interface\Src\VL53L1X_calibration.c
+drone\vl53l1x_calibration.o: ../InterFace/Inc/VL53L1X_api.h
+drone\vl53l1x_calibration.o: ../InterFace/Inc/vl53l1_platform.h
+drone\vl53l1x_calibration.o: ../InterFace/Inc/vl53l1_types.h
+drone\vl53l1x_calibration.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stdint.h
+drone\vl53l1x_calibration.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stddef.h
+drone\vl53l1x_calibration.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\string.h
+drone\vl53l1x_calibration.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stdio.h
+drone\vl53l1x_calibration.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stdlib.h
+drone\vl53l1x_calibration.o: ../InterFace/Inc/VL53L1X_calibration.h

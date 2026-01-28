@@ -1,0 +1,13 @@
+drone\croutine.o: ..\Middle\FreeRTOS\croutine.c
+drone\croutine.o: ../Middle/FreeRTOS/include/FreeRTOS.h
+drone\croutine.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stddef.h
+drone\croutine.o: C:\install\keil\keil_core\ARM\arm5_compiler\Bin\..\include\stdint.h
+drone\croutine.o: ../Middle/FreeRTOS/include/FreeRTOSConfig.h
+drone\croutine.o: ../Middle/FreeRTOS/include/projdefs.h
+drone\croutine.o: ../Middle/FreeRTOS/include/portable.h
+drone\croutine.o: ../Middle/FreeRTOS/include/deprecated_definitions.h
+drone\croutine.o: ../Middle/FreeRTOS/portable/RVDS/ARM_CM3/portmacro.h
+drone\croutine.o: ../Middle/FreeRTOS/include/mpu_wrappers.h
+drone\croutine.o: ../Middle/FreeRTOS/include/task.h
+drone\croutine.o: ../Middle/FreeRTOS/include/list.h
+drone\croutine.o: ../Middle/FreeRTOS/include/croutine.h
