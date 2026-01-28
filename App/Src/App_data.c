@@ -1,12 +1,13 @@
 /*
- * @Author: tj
+ * @Author: tj 2854941213@qq.com
  * @Date: 2026-01-19 22:55:41
- * @LastEditTime: 2026-01-28 12:06:20
- * @FilePath: \MDK-ARMc:\project\drone_2026_1_16\drone\App\Src\App_data.c
+ * @LastEditTime: 2026-01-28 18:27:37
+ * @LastEditors: xiaoxon7808 2854941213@qq.com
  * @Description:
- *
- * Copyright (c) 2026 by ${git_name_email}, All Rights Reserved.
+ * @FilePath: \MDK-ARMc:\project\drone_2026_1_16\drone\App\Src\App_data.c
+ * Copyright (c) 2026 by 2854941213@qq.com, All Rights Reserved.
  */
+
 #include "App_data.h"
 
 uint8_t flag = 0;
@@ -59,6 +60,7 @@ uint32_t enter_min_tick = 0;
  * @param {Rcdata_t} *data 存放遥控数据的结构体
  * @return {*} 返回油门状态
  */
+
 THE_status_e App_data_unlock(Rcdata_t *data)
 {
     switch (current_thr_state)

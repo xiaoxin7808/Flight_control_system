@@ -1,12 +1,13 @@
 /*
- * @Author: tj
+ * @Author: tj 2854941213@qq.com
  * @Date: 2026-01-17 01:22:02
- * @LastEditTime: 2026-01-28 13:10:43
- * @FilePath: \MDK-ARMc:\project\drone_2026_1_16\drone\Drone_Task\drone_task.c
+ * @LastEditTime: 2026-01-28 18:02:53
+ * @LastEditors: tj 2854941213@qq.com
  * @Description:
- *
- * Copyright (c) 2026 by ${git_name_email}, All Rights Reserved.
+ * @FilePath: \MDK-ARMc:\project\drone_2026_1_16\drone\Drone_Task\drone_task.c
+ * Copyright (c) 2026 by 2854941213@qq.com, All Rights Reserved.
  */
+
 #include "drone_task.h"
 
 /*全局变量区 Start*/
