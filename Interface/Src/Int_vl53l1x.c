@@ -1,3 +1,12 @@
+/*
+ * @Author: tj
+ * @Date: 2026-01-27 21:00:26
+ * @LastEditTime: 2026-01-28 17:22:31
+ * @FilePath: \MDK-ARMc:\project\drone_2026_1_16\drone\Interface\Src\Int_vl53l1x.c
+ * @Description: 
+ * 
+ * Copyright (c) 2026 by ${git_name_email}, All Rights Reserved. 
+ */
 #include "Int_vl53l1x.h"
 
 void Int_vl53l1x_init(void)
@@ -52,5 +61,5 @@ void Int_vl53l1x_getDistance(uint16_t *Distance)
         status = VL53L1X_ClearInterrupt(VL53Addr); /* clear interrupt has to be called to enable next interrupt*/
     }
 }
-
+int i = 0;
 
